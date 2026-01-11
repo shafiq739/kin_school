@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KIN School</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arial+Black&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+        color: #222;
+        line-height: 1.7;
+      }
+      header {
+        background: #fff;
+        padding: 25px 40px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        text-align: center;
+        border-bottom-left-radius: 15px;
+        border-bottom-right-radius: 15px;
+      }
+      .container {
+        max-width: 1100px;
+        margin: 50px auto;
+        padding: 0 20px;
+      }
+      h2 {
+        margin-top: 40px;
+        color: #222;
+        text-align: center;
+        font-size: 28px;
+      }
+      .highlight {
+        font-family: "Arial Black", Arial, sans-serif;
+        color: red;
+      }
+      ul {
+        margin-left: 20px;
+      }
+      li {
+        margin-bottom: 12px;
+      }
+      .card {
+        background: #fff;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s, box-shadow 0.3s;
+        cursor: pointer;
+        text-align: center;
+        font-size: 18px;
+        font-weight: bold;
+        color: #333;
+        background: linear-gradient(145deg, #ffffff, #e6f0fa);
+      }
+      .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+      }
+      .card-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+      }
+      .card-content {
+        background: #fff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        margin-bottom: 40px;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .card-content:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+      }
+      footer {
+        background: #222;
+        color: #fff;
+        text-align: center;
+        padding: 25px;
+        margin-top: 60px;
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+      }
+      @media (max-width: 700px) {
+        .card-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        h2 {
+          font-size: 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo"></div>
+    </header>
+
+    <div class="container">
+      <div class="card-content">
+        <p>
+          সুবিধাবঞ্চিত পথশিশুদের জন্য শিক্ষার সুযোগ তৈরি এবং তাদের জীবনে আনন্দের
+          ছোঁয়া দেওয়ার উদ্দেশ্যে
+          <strong>‘চেনা হোক প্রতি মুখ, শিক্ষার আয়নায়’</strong>–এই স্লোগানকে
+          সামনে রেখে ২০০৪ সালের ২৬ মার্চ
+          <span class="highlight">KIN</span> School এর যাত্রা শুরু হয়।
+        </p>
+        <p>
+          <span class="highlight">KIN</span> সংগঠনের প্রতিষ্ঠার পরের বছরই
+          <span class="highlight">KIN</span> School প্রতিষ্ঠা করা হয়‚ যা ছিল
+          নিরক্ষতার বিরুদ্ধে একটি প্রতিবাদী পদক্ষেপ।
+        </p>
+      </div>
+
+      <div class="card-content">
+        <p>
+          বিশ্ববিদ্যালয়ের স্বেচ্ছাবাসী শিক্ষার্থীরা প্রতিদিন বিকেলে সুবিধাবঞ্চিত
+          শিশুদের পাঠদান করেন।
+        </p>
+        <p>
+          স্কুলে যাওয়া ও না যাওয়া শিশুদের জন্য পৃথক সিলেবাস রয়েছে। শিক্ষার্থীদের
+          বই-খাতা সরবরাহ, ভর্তি ফি ও বোর্ড পরীক্ষার খরচে আর্থিক সহায়তা প্রদান
+          করা হয়।
+        </p>
+        <p>
+          শিক্ষার্থীদের সৃজনশীলতা বিকাশে নাচ, গান, চিত্রাঙ্কন এবং চলচ্চিত্র
+          প্রদর্শনের আয়োজন করা হয়।
+          <span class="highlight">KIN</span> School সুবিধাবঞ্চিত শিশুদের জন্য
+          শিক্ষার আলো পৌঁছে দেওয়ার একটি সফল উদ্যোগ।
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <div class="card" onclick="goToPage('14th.html')">১৪ তম বর্ষপূর্তি</div>
+        <div class="card" onclick="goToPage('15th.html')">১৫ তম বর্ষপূর্তি</div>
+        <div class="card" onclick="goToPage('17th.html')">১৭ তম বর্ষপূর্তি</div>
+        <div class="card" onclick="goToPage('18th.html')">১৮ তম বর্ষপূর্তি</div>
+        <div class="card" onclick="goToPage('19th.html')">১৯ তম বর্ষপূর্তি</div>
+        <div class="card" onclick="goToPage('20th.html')">২০ তম বর্ষপূর্তি</div>
+      </div>
+
+      <div class="card-content">
+        <h2><span class="highlight">KIN</span> স্কুলের কার্যক্রম</h2>
+        <ul>
+          <li>সুবিধাবঞ্চিত শিশুদের সুস্থ জীবনমান নিশ্চিত করা।</li>
+          <li>
+            '<span class="highlight">KIN</span> স্কুল' এর মাধ্যমে নিয়মিত
+            শিক্ষাদান প্রক্রিয়া।
+          </li>
+          <li>সুস্থ বিনোদন ও মুক্ত সাংস্কৃতিক চর্চায় শিশুদের উদ্বুদ্ধ করা।</li>
+          <li>নিয়মিত স্বাস্থ্য সেবা (মেডিকেল চেকআপ) এর ব্যবস্থা করা।</li>
+          <li>
+            জাতীয় উৎসবে বিশ্ববিদ্যালয়ের সাংস্কৃতিক অনুষ্ঠানে অংশগ্রহণ নিশ্চিত
+            করা।
+          </li>
+          <li>ঈদ ও শীতের মৌসুমে নতুন কাপড় উপহার দেওয়া।</li>
+          <li>প্রয়োজনীয় শিক্ষা উপকরণ স্কুল থেকে প্রদান করা।</li>
+          <li>
+            সরকারি ও বেসরকারি স্কুলে ভর্তির ক্ষেত্রে আর্থিক সহায়তা প্রদান।
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        © 2026 <span class="highlight">KIN</span> School. All Rights Reserved.
+      </p>
+    </footer>
+
+    <script>
+      function goToPage(page) {
+        window.location.href = page;
+      }
+    </script>
+  </body>
+</html>
